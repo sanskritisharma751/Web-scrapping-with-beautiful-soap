@@ -25,6 +25,6 @@ all_links=soup.find_all('a')
 
 for links in all_links:
      href=links.get('href')
-     if href and isinstance(href, str) and href.startswith("https"):
+     if href and isinstance(href,str) and href.startswith("https"):
         print(href)
 
