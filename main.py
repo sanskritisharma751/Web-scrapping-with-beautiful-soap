@@ -27,4 +27,5 @@ for links in all_links:
      href=links.get('href')
      if href and isinstance(href,str) and href.startswith("https"):
         print(href)
+        break
 
